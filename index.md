@@ -5,46 +5,50 @@ permalink: /
 ---
 
 <div class="hero">
-<h1>SCOPA Lab</h1>
+<h1>SCOPA Group</h1>
 <p>Where <span class="hero-accent">simulation</span> meets <span class="hero-accent">learning</span> &mdash; algorithms with the rigor of numerical analysis and the reach of modern hardware to enable data-driven discovery.</p>
 </div>
 
 ## Overview
 
-The **Scientific Computing, Optimization & Parallel Algorithms** (SCOPA) lab is part of the [Department of Mathematics](https://math.tufts.edu) at Tufts University.
+The **Scientific Computing, Optimization & Parallel Algorithms** (SCOPA) group is part of the [Department of Mathematics](https://math.tufts.edu) at Tufts University.
 
-Our goal is the design of principled and scalable algorithms at the interface of machine learning, optimization, and scientific computing. We are interested in methods that combine the interpretability and predictive power of mechanistic models with the flexibility of learning, and in the numerical analysis that makes them trustworthy --- stability, structure preservation, and a rigorous accounting of uncertainty. Our work is driven by applications in medical imaging and the life sciences, and much of it is released as open-source software for GPU and supercomputing platforms.
+Our goal is the design of principled and scalable algorithms at the interface of machine learning, optimization, and scientific computing. We are interested in methods that combine the interpretability and predictive power of mechanistic models with the flexibility of learning, and in the numerical analysis that makes them trustworthy --- stability, structure preservation, and a rigorous accounting of uncertainty. Our work is driven by applications in medical imaging and the life sciences, and much of it is released as [open-source software]({{ '/software/' | relative_url }}) for GPU and supercomputing platforms.
 
-## Research Areas
+## News
 
-- Scientific machine learning and data-driven modeling
-- Inverse problems and PDE-constrained optimization
-- Numerical optimization, including optimization for machine learning
-- Tensor methods, model reduction, and surrogate models
-- Uncertainty quantification and Bayesian inference
-- Nonlinear optimal control
-- Geometric methods and the analysis of shapes and manifold-valued data
-- Scalable, parallel, and GPU-accelerated algorithms
+<ul class="news-list">
+{%- for item in site.data.news limit: 6 %}
+  <li class="news-item">
+    <span class="news-date">{{ item.date }}</span>
+    <span class="news-text">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>
+  </li>
+{%- endfor %}
+</ul>
 
 ## Research Themes
 
 <div class="research-grid">
 <div class="research-card">
 <h3>Integrating models with data</h3>
-<p>Much of our work concerns settings in which a mechanistic model &mdash; typically a system of differential equations &mdash; must be reconciled with observations. This leads to large-scale problems that are nonconvex, ill-posed, and expensive to solve. We are interested in formulations that respect the structure of the underlying problem, in fast solvers that make such problems tractable at realistic scale, and in Bayesian and randomized techniques that quantify the uncertainty of the resulting estimates.</p>
+<p>Reconciling mechanistic models &mdash; typically differential equations &mdash; with observations leads to large-scale problems that are nonconvex, ill-posed, and expensive to solve. We develop formulations that respect their structure, fast solvers, and Bayesian and randomized techniques that quantify uncertainty.</p>
+<p class="research-more"><a href="{{ '/research/#models-and-data' | relative_url }}">More on this theme</a></p>
 </div>
 <div class="research-card">
 <h3>Learning and numerics</h3>
-<p>Mechanistic models are interpretable and extrapolate beyond the data, but they are costly; learned models are fast and flexible, but can be opaque and unreliable outside the regime they were trained on. A growing part of our work combines the two in a principled way, through continuous-time and dynamical-systems formulations of learning, structure- and stability-preserving discretizations, optimization methods for training, and surrogate and operator-learning frameworks. The guiding question is how to bring the standards of numerical analysis &mdash; stability, convergence, well-posedness &mdash; to methods that learn from data.</p>
+<p>We combine mechanistic and learned models in a principled way, through continuous-time formulations of learning, structure- and stability-preserving discretizations, optimization methods for training, and surrogate and operator learning &mdash; bringing the standards of numerical analysis to methods that learn from data.</p>
+<p class="research-more"><a href="{{ '/research/#learning-and-numerics' | relative_url }}">More on this theme</a></p>
 </div>
 <div class="research-card">
 <h3>Reduction and scale</h3>
-<p>Making these problems affordable is itself a mathematical question. Tensor-based reduced-order models and learned surrogates compress parametric models into forms cheap enough for many-query settings such as model calibration, uncertainty quantification, and digital twins. Complementing this, we design parallel and GPU-accelerated algorithms so that the resulting methods scale from a workstation to a supercomputer.</p>
+<p>Tensor-based reduced-order models and learned surrogates make many-query tasks such as model calibration, uncertainty quantification, and digital twins affordable, and parallel and GPU-accelerated algorithms let our methods scale from a workstation to a supercomputer.</p>
+<p class="research-more"><a href="{{ '/research/#reduction-and-scale' | relative_url }}">More on this theme</a></p>
 </div>
 <div class="research-card">
 <h3>Geometry and applications</h3>
-<p>Many of the objects we work with &mdash; images, shapes, deformations, and covariance structures &mdash; do not live in flat vector spaces, and respecting their geometry is often what makes an algorithm both meaningful and efficient. These methods are driven by applications in medical imaging and the life sciences, including computational anatomy, biophysical modeling of disease progression, cardiology, and systems biology.</p>
+<p>Images, shapes, deformations, and covariance structures do not live in flat vector spaces, and respecting their geometry makes algorithms both meaningful and efficient. Applications include computational anatomy, brain tumor modeling, cardiology, and systems biology.</p>
+<p class="research-more"><a href="{{ '/research/#geometry-and-applications' | relative_url }}">More on this theme</a></p>
 </div>
 </div>
 
-A more detailed description of our work is on the [research page]({{ '/research/' | relative_url }}); our [publications, talks, and posters]({{ '/publications/' | relative_url }}) and [lab members]({{ '/people/' | relative_url }}) are listed separately. Code is released at [github.com/scopagroup](https://github.com/scopagroup).
+Our [publications, talks, and posters]({{ '/publications/' | relative_url }}), [software]({{ '/software/' | relative_url }}), and [group members]({{ '/people/' | relative_url }}) are listed separately. Students interested in working with us can find information on the [Join us]({{ '/join/' | relative_url }}) page.

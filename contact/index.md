@@ -19,3 +19,5 @@ permalink: /contact/
 </dl>
 
 You can find out more on my personal webpage: [andreasmang.github.io](https://andreasmang.github.io).
+
+Prospective students: please read the [Join us]({{ '/join/' | relative_url }}) page before getting in touch.

@@ -25,8 +25,10 @@
       <nav class="site-nav" id="site-nav">
         <a href="{{ '/' | relative_url }}" class="{% if page.url == '/' %}active{% endif %}">Home</a>
         <a href="{{ '/research/' | relative_url }}" class="{% if page.url contains '/research' %}active{% endif %}">Research</a>
+        <a href="{{ '/software/' | relative_url }}" class="{% if page.url contains '/software' %}active{% endif %}">Software</a>
         <a href="{{ '/publications/' | relative_url }}" class="{% if page.url contains '/publications' %}active{% endif %}">Publications</a>
         <a href="{{ '/people/' | relative_url }}" class="{% if page.url contains '/people' %}active{% endif %}">People</a>
+        <a href="{{ '/join/' | relative_url }}" class="{% if page.url contains '/join' %}active{% endif %}">Join us</a>
         <a href="{{ '/contact/' | relative_url }}" class="{% if page.url contains '/contact' %}active{% endif %}">Contact</a>
       </nav>
     </div>
@@ -40,9 +42,10 @@
 
   <footer class="site-footer">
     <div class="footer-container">
-      <p>&copy; {{ site.time | date: '%Y' }} SCOPA Lab &mdash; <a href="https://math.tufts.edu">Department of Mathematics</a>, Tufts University</p>
+      <p>&copy; {{ site.time | date: '%Y' }} SCOPA Group &mdash; <a href="https://math.tufts.edu">Department of Mathematics</a>, Tufts University</p>
       <p class="footer-links">
         <a href="https://github.com/scopagroup">GitHub</a> &middot;
+        <a href="{{ '/join/' | relative_url }}">Join us</a> &middot;
         <a href="{{ '/contact/' | relative_url }}">Contact</a>
       </p>
     </div>

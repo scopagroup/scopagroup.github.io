@@ -1,5 +1,5 @@
 /* ============================================================
-   SCOPA Lab -- Light Academic Group Website
+   SCOPA Group -- Light Academic Group Website
    Scientific Computing, Optimization & Parallel Algorithms
    ============================================================ */
 
@@ -136,7 +136,7 @@ img {
 }
 
 .header-container {
-  /* Wider than --content-width so the full lab name and all five nav
+  /* Wider than --content-width so the full group name and all seven nav
      items fit on one line without truncating. */
   max-width: var(--header-width);
   margin: 0 auto;
@@ -624,6 +624,19 @@ details > p:first-of-type {
 .pub-filter.active .pub-filter-n { opacity: 0.85; }
 
 .output-section[hidden] { display: none; }
+.pub-year-group[hidden] { display: none; }
+
+.pub-year {
+  font-size: 1rem;
+  color: var(--color-muted);
+  margin: 1.5rem 0 0.25rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid var(--color-border);
+  font-variant-numeric: tabular-nums;
+}
+
+/* group members in author lists */
+.pub-meta strong { color: var(--color-heading); }
 
 .pub-list {
   list-style: none;
@@ -723,11 +736,78 @@ details > p:first-of-type {
 }
 
 /* ============================================================
+   NEWS (home page)
+   ============================================================ */
+.news-list {
+  list-style: none;
+  margin: 1.25rem 0 1.5rem;
+  padding: 0;
+}
+.news-list .news-item {
+  display: grid;
+  grid-template-columns: 6.5rem 1fr;
+  gap: 0 1rem;
+  padding: 0.6rem 0;
+  margin: 0;
+  border-bottom: 1px solid var(--color-border);
+}
+.news-list .news-item:last-child { border-bottom: none; }
+.news-date {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  padding-top: 0.1rem;
+}
+
+/* "More on this theme" link under each research card */
+.research-card p.research-more {
+  margin: 0.75rem 0 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.research-more a::after { content: " \2192"; }
+
+/* ============================================================
+   PEOPLE -- principal investigator card
+   ============================================================ */
+.person-card .person-links {
+  margin-top: 0.4rem;
+  font-size: 0.8rem;
+}
+
+/* ============================================================
+   SOFTWARE
+   ============================================================ */
+.software-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-left: 4px solid var(--color-accent);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  box-shadow: var(--shadow-sm);
+}
+.software-card .software-name {
+  margin: 0 0 0.15rem;
+  padding-left: 0;
+  border-left: none;   /* the card already carries the accent bar */
+  font-size: 1.25rem;
+  color: var(--color-accent);
+}
+.software-card .software-tagline {
+  color: var(--color-muted);
+  margin-bottom: 0.9rem;
+}
+.software-card p:last-child { margin-bottom: 0; }
+
+/* ============================================================
    RESPONSIVE -- Tablet & Mobile
    ============================================================ */
 /* Below the header's full width there is no longer room for the spelled-out
-   lab name next to five nav items, so drop it rather than truncate it. */
-@media (max-width: 62.5em) {   /* 1000px */
+   group name next to seven nav items, so drop it rather than truncate it. */
+@media (max-width: 66em) {     /* 1056px: the header's max width plus padding */
   .logo-sub { display: none; }
 }
 
@@ -758,6 +838,7 @@ details > p:first-of-type {
   .hero { padding: 2rem 1.25rem; }
   .hero h1 { font-size: 1.6rem; }
   .people-grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 1rem; }
+  .news-list .news-item { grid-template-columns: 1fr; }
   .content-container {
     padding: 1.75rem 1.15rem 2rem;
   }

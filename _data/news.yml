@@ -1,0 +1,33 @@
+# News items shown on the home page, newest first. Only the six newest
+# entries are displayed; older ones can stay here or be deleted.
+#
+# Fields:
+#   date -- shown as written, e.g. "Nov 2026" or "Fall 2026"
+#   text -- one sentence; Markdown links are allowed
+
+- date: "Nov 2026"
+  text: "C. Chukwuemeka and S. Bari presented posters at the SIAM Conference on Mathematics of Data Science (MDS26) in Salt Lake City, UT, co-chaired by A. Mang."
+
+- date: "Oct 2026"
+  text: "A. Islam gave a talk, and S. Regmi and P. Amiri presented posters, at the SIAM Texas-Louisiana Sectional Meeting at Southern Methodist University in Dallas, TX."
+
+- date: "Fall 2026"
+  text: "The SCOPA group has moved to the [Department of Mathematics](https://math.tufts.edu) at Tufts University."
+
+- date: "Jul 2026"
+  text: "A. Islam presented work on tensorial surrogate models for brain tumor growth at the SIAM Annual Meeting (AN26) in Cleveland, OH."
+
+- date: "Jul 2026"
+  text: "New preprint on [tensor-based reduced-order modeling for optimization-based inverse problems](https://arxiv.org/abs/2607.12613), with M. Olshanskii."
+
+- date: "May 2026"
+  text: "Our paper on [neural networks for Bayesian inverse problems governed by a nonlinear ODE](https://doi.org/10.1137/24M1711480), based on the PhD work of G. Villalobos, appeared in the SIAM Journal on Scientific Computing."
+
+- date: "Mar 2026"
+  text: "New preprint by A. Islam on [tensorial reduced-order models for brain tumor growth modeling](https://arxiv.org/abs/2603.14101)."
+
+- date: "Mar 2026"
+  text: "SIAM News published [an article](https://www.siam.org/publications/siam-news/articles/cbms-conference-research-at-the-interface-of-applied-mathematics-and-machine-learning/) on the NSF CBMS conference on research at the interface of applied mathematics and machine learning, which we co-organized in 2025."
+
+- date: "Aug 2025"
+  text: "Jannatul Ferdous Chhoa completed a PhD with a thesis on multigrid-preconditioned Newton–Krylov methods for diffeomorphic image registration."

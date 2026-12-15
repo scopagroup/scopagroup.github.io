@@ -6,7 +6,7 @@ permalink: /publications/
 
 # Publications & Presentations
 
-Below you can find the publications, talks, and posters of members of the SCOPA lab. A more complete list of publications can be found on the [Google Scholar profile](https://scholar.google.com/citations?user=CJc0_msAAAAJ) of the lab director.
+Below you can find the publications, talks, and posters of members of the SCOPA group, newest first. Names of group members are shown in bold. A more complete list of publications can be found on the [Google Scholar profile](https://scholar.google.com/citations?user=CJc0_msAAAAJ) of Andreas Mang.
 
 {%- assign cats = site.data.publications | map: "category" -%}
 {%- assign n_journal     = 0 -%}{%- assign n_preprint = 0 -%}{%- assign n_conference = 0 -%}
@@ -43,11 +43,20 @@ Below you can find the publications, talks, and posters of members of the SCOPA 
 
 <section class="output-section" id="section-publications">
 <h2>Publications</h2>
+{%- assign years = site.data.publications | group_by: "year" %}
+{%- for year in years %}
+<div class="pub-year-group">
+<h3 class="pub-year">{{ year.name }}</h3>
 <ul class="pub-list">
-{%- for pub in site.data.publications %}
+{%- for pub in year.items %}
+  {%- assign authors = pub.authors | escape %}
+  {%- for member in site.data.members %}
+    {%- capture bold %}<strong>{{ member }}</strong>{% endcapture %}
+    {%- assign authors = authors | replace: member, bold %}
+  {%- endfor %}
   <li class="pub-item" data-category="{{ pub.category }}">
     <div class="pub-title">{{ pub.title | escape }}</div>
-    <div class="pub-meta">{{ pub.authors | escape }}. {% if pub.venue and pub.venue != "" %}{{ pub.venue | escape }}{% else %}{{ pub.year }}{% endif %}.</div>
+    <div class="pub-meta">{{ authors }}. {% if pub.venue and pub.venue != "" %}{{ pub.venue | escape }}{% else %}{{ pub.year }}{% endif %}.</div>
     <div class="pub-links">
       {%- if pub.category == "bookchapter" %}<span class="pub-category bookchapter">chapter</span>
       {%- else %}<span class="pub-category {{ pub.category }}">{{ pub.category }}</span>
@@ -58,12 +67,18 @@ Below you can find the publications, talks, and posters of members of the SCOPA 
   </li>
 {%- endfor %}
 </ul>
+</div>
+{%- endfor %}
 </section>
 
 <section class="output-section" id="section-talks">
 <h2>Talks</h2>
+{%- assign years = site.data.talks | group_by: "year" %}
+{%- for year in years %}
+<div class="pub-year-group">
+<h3 class="pub-year">{{ year.name }}</h3>
 <ul class="pub-list">
-{%- for talk in site.data.talks %}
+{%- for talk in year.items %}
   <li class="pub-item" data-category="talk">
     <div class="pub-title">{{ talk.title | escape }}</div>
     <div class="pub-meta">{{ talk.speaker | escape }}. {{ talk.kind | escape }}{% if talk.host %} (host: {{ talk.host | escape }}){% endif %} at {{ talk.venue | escape }}{% if talk.acronym or talk.session %} ({% if talk.acronym %}{{ talk.acronym | escape }}{% if talk.session %}; {% endif %}{% endif %}{% if talk.session %}Session: {{ talk.session | escape }}{% endif %}){% endif %}, {{ talk.location | escape }}, {{ talk.year }}.</div>
@@ -71,12 +86,18 @@ Below you can find the publications, talks, and posters of members of the SCOPA 
   </li>
 {%- endfor %}
 </ul>
+</div>
+{%- endfor %}
 </section>
 
 <section class="output-section" id="section-posters">
 <h2>Posters</h2>
+{%- assign years = site.data.posters | group_by: "year" %}
+{%- for year in years %}
+<div class="pub-year-group">
+<h3 class="pub-year">{{ year.name }}</h3>
 <ul class="pub-list">
-{%- for poster in site.data.posters %}
+{%- for poster in year.items %}
   <li class="pub-item" data-category="poster">
     <div class="pub-title">{{ poster.title | escape }}</div>
     <div class="pub-meta">{{ poster.speaker | escape }}. Poster at {{ poster.venue | escape }}{% if poster.acronym %} ({{ poster.acronym | escape }}){% endif %}, {{ poster.location | escape }}, {{ poster.year }}.</div>
@@ -84,6 +105,8 @@ Below you can find the publications, talks, and posters of members of the SCOPA 
   </li>
 {%- endfor %}
 </ul>
+</div>
+{%- endfor %}
 </section>
 
 <p class="pub-status visually-hidden" role="status" aria-live="polite"></p>
@@ -93,6 +116,7 @@ Below you can find the publications, talks, and posters of members of the SCOPA 
 (function () {
   var typeBtns = Array.prototype.slice.call(document.querySelectorAll('.pub-filter'));
   var sections = Array.prototype.slice.call(document.querySelectorAll('.output-section'));
+  var yearGroups = Array.prototype.slice.call(document.querySelectorAll('.pub-year-group'));
   var items = Array.prototype.slice.call(document.querySelectorAll('.pub-item'));
   var empty = document.querySelector('.pub-empty');
   var status = document.querySelector('.pub-status');
@@ -104,6 +128,10 @@ Below you can find the publications, talks, and posters of members of the SCOPA 
       var show = curType === 'all' || it.getAttribute('data-category') === curType;
       it.hidden = !show;
       if (show) { visible++; }
+    });
+    // Hide a year heading when the filter leaves nothing under it.
+    yearGroups.forEach(function (grp) {
+      grp.hidden = grp.querySelectorAll('.pub-item:not([hidden])').length === 0;
     });
     sections.forEach(function (sec) {
       var shown = sec.querySelectorAll('.pub-item:not([hidden])').length;

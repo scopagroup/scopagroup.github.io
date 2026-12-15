@@ -1,0 +1,40 @@
+# Current and former group members, written exactly as their names appear in
+# the `authors` field of publications.yml ("initials surname"). Every match is
+# shown in bold on the publications page. Add a name here when someone joins.
+#
+# A name must not be a substring of another author's name (for example,
+# "J. Kim" would also match inside "J. Y. Kim"), so give the full initials.
+
+# principal investigator
+- "A. Mang"
+
+# current members
+- "P. Amiri"
+- "A. Islam"
+- "S. Regmi"
+- "C. Chukwuemeka"
+
+# former PhD students
+- "J. F. Chhoa"
+- "R. Sultamuratov"
+- "G. Villalobos"
+- "J. Y. Kim"
+
+# alumni
+- "D. B. Le"
+- "A. Nair"
+- "L. Meng"
+- "M. Konduri"
+- "B. Gutierrez"
+- "D. Khan"
+- "A. H. A. Syed"
+- "Y. Syed"
+- "G. Singh"
+- "S. Sarmadi"
+- "H. Rosso"
+- "H. Dabirian"
+- "J. Herring"
+- "F. Huber"
+- "E. Gabrysch"
+- "B. Gonzalez"
+- "O. Lowy"
