@@ -26,7 +26,7 @@ Below you can find a list of the current and past members of the SCOPA group. If
 <div class="person-role">Graduate Student</div>
 </div>
 <div class="person-card">
-<div class="person-name">Asikul Islam</div>
+<div class="person-name"><a href="https://ashikislam828.github.io">Asikul Islam</a></div>
 <div class="person-role">Graduate Student</div>
 </div>
 <div class="person-card">

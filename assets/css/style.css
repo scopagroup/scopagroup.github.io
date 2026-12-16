@@ -1,6 +1,6 @@
 /* ============================================================
    SCOPA Group -- Light Academic Group Website
-   Scientific Computing, Optimization & Parallel Algorithms
+   Simulation, Calibration, Optimization, Prediction & Analysis
    ============================================================ */
 
 /* --- CSS Custom Properties --- */
@@ -164,6 +164,16 @@ img {
   letter-spacing: 0.08em;
   color: var(--color-accent);
   flex-shrink: 0;
+}
+
+/* The O of the wordmark is the seed-spiral mark (160 seeds at the golden angle).
+   It takes the letters' colour through currentColor; 0.74em matches the cap
+   height of a bold O, and the right margin restores the letter spacing. */
+.logo-o {
+  width: 0.74em;
+  height: 0.74em;
+  vertical-align: -0.012em;
+  margin: 0 0.1em 0 0.02em;
 }
 
 .logo-sub {

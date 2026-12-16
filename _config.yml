@@ -1,5 +1,5 @@
 title: "SCOPA"
-description: "SCOPA — Scientific Computing, Optimization & Parallel Algorithms Group, Department of Mathematics, Tufts University"
+description: "SCOPA (Simulation, Calibration, Optimization, Prediction & Analysis) is a scientific computing group in the Department of Mathematics at Tufts University."
 lang: en
 
 plugins:
@@ -26,4 +26,4 @@ defaults:
         path: /assets/images/social-card.png
         width: 1200
         height: 630
-        alt: "SCOPA - Scientific Computing, Optimization & Parallel Algorithms"
+        alt: "SCOPA - Simulation, Calibration, Optimization, Prediction & Analysis"

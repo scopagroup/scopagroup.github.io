@@ -11,7 +11,7 @@ permalink: /
 
 ## Overview
 
-The **Scientific Computing, Optimization & Parallel Algorithms** (SCOPA) group is part of the [Department of Mathematics](https://math.tufts.edu) at Tufts University.
+SCOPA (**Simulation, Calibration, Optimization, Prediction & Analysis**) is a scientific computing group in the [Department of Mathematics](https://math.tufts.edu) at Tufts University.
 
 Our goal is the design of principled and scalable algorithms at the interface of machine learning, optimization, and scientific computing. We are interested in methods that combine the interpretability and predictive power of mechanistic models with the flexibility of learning, and in the numerical analysis that makes them trustworthy --- stability, structure preservation, and a rigorous accounting of uncertainty. Our work is driven by applications in medical imaging and the life sciences, and much of it is released as [open-source software]({{ '/software/' | relative_url }}) for GPU and supercomputing platforms.
 
