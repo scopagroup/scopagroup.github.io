@@ -168,7 +168,9 @@ img {
 
 /* The O of the wordmark is the seed-spiral mark (160 seeds at the golden angle).
    It takes the letters' colour through currentColor; 0.74em matches the cap
-   height of a bold O, and the right margin restores the letter spacing. */
+   height of a bold O, and the right margin restores the letter spacing.
+   The SVG (_includes/logo-seeds.svg) repeats the size as width/height
+   attributes, so a stale cached stylesheet cannot blow it up. */
 .logo-o {
   width: 0.74em;
   height: 0.74em;
