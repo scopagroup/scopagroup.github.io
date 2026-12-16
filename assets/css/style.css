@@ -782,14 +782,6 @@ details > p:first-of-type {
 .research-more a::after { content: " \2192"; }
 
 /* ============================================================
-   PEOPLE -- principal investigator card
-   ============================================================ */
-.person-card .person-links {
-  margin-top: 0.4rem;
-  font-size: 0.8rem;
-}
-
-/* ============================================================
    SOFTWARE
    ============================================================ */
 .software-card {

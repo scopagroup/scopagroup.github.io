@@ -8,16 +8,6 @@ permalink: /people/
 
 Below you can find a list of the current and past members of the SCOPA group. If you are interested in joining the group, please see the [Join us]({{ '/join/' | relative_url }}) page.
 
-## Principal Investigator
-
-<div class="people-grid">
-<div class="person-card person-card-pi">
-<div class="person-name"><a href="https://andreasmang.github.io">Andreas Mang</a></div>
-<div class="person-role">Associate Professor of Mathematics</div>
-<div class="person-links"><a href="https://scholar.google.com/citations?user=CJc0_msAAAAJ">Google Scholar</a> &middot; <a href="https://github.com/andreasmang">GitHub</a> &middot; <a href="https://orcid.org/0000-0003-4605-3290">ORCID</a></div>
-</div>
-</div>
-
 ## Current Members
 
 <div class="people-grid">
@@ -26,15 +16,19 @@ Below you can find a list of the current and past members of the SCOPA group. If
 <div class="person-role">Graduate Student</div>
 </div>
 <div class="person-card">
+<div class="person-name"><a href="https://sites.google.com/view/chrischukwu/home">Christopher Chukwuemeka</a></div>
+<div class="person-role">Graduate Student</div>
+</div>
+<div class="person-card">
 <div class="person-name"><a href="https://ashikislam828.github.io">Asikul Islam</a></div>
 <div class="person-role">Graduate Student</div>
 </div>
 <div class="person-card">
-<div class="person-name"><a href="https://scholar.google.com/citations?user=x4Th7jYAAAAJ">Samundra Regmi</a></div>
-<div class="person-role">Graduate Student</div>
+<div class="person-name"><a href="https://andreasmang.github.io">Andreas Mang</a></div>
+<div class="person-role">Associate Professor</div>
 </div>
 <div class="person-card">
-<div class="person-name"><a href="https://sites.google.com/view/chrischukwu/home">Christopher Chukwuemeka</a></div>
+<div class="person-name"><a href="https://scholar.google.com/citations?user=x4Th7jYAAAAJ">Samundra Regmi</a></div>
 <div class="person-role">Graduate Student</div>
 </div>
 </div>
