@@ -158,24 +158,22 @@ img {
 }
 .site-logo:hover { text-decoration: none; color: var(--color-header-text); }
 
-.logo-text {
-  font-size: 1.5rem;
-  font-weight: 800;
-  letter-spacing: 0.08em;
+/* The SC(seeds)PA wordmark is fixed artwork (_includes/logo-wordmark.svg,
+   same as assets/logo/): Inter ExtraBold outlines with the 160-seed spiral as
+   the O, 1.33x the cap height.  Letters and seeds take currentColor, the
+   orange centre stays.  --logo-h is the artwork's full height; the caps are
+   0.752 of it, so 1.41rem keeps them at the old 24px bold text's cap height.
+   The letters' baseline sits 0.124 of the height above the bottom (the O
+   hangs below it), so the negative bottom margin puts that baseline on the
+   flex baseline the subtitle aligns to.  The SVG also carries width/height
+   attributes, so a stale cached stylesheet cannot blow it up. */
+.logo-wordmark {
+  --logo-h: 1.41rem;
+  height: var(--logo-h);
+  width: auto;
+  margin-bottom: calc(var(--logo-h) * -0.124);
   color: var(--color-accent);
   flex-shrink: 0;
-}
-
-/* The O of the wordmark is the seed-spiral mark (160 seeds at the golden angle).
-   It takes the letters' colour through currentColor; 0.74em matches the cap
-   height of a bold O, and the right margin restores the letter spacing.
-   The SVG (_includes/logo-seeds.svg) repeats the size as width/height
-   attributes, so a stale cached stylesheet cannot blow it up. */
-.logo-o {
-  width: 0.74em;
-  height: 0.74em;
-  vertical-align: -0.012em;
-  margin: 0 0.1em 0 0.02em;
 }
 
 .logo-sub {
@@ -849,7 +847,7 @@ details > p:first-of-type {
 }
 
 @media (max-width: 30em) {     /* 480px */
-  .logo-text { font-size: 1.25rem; }
+  .logo-wordmark { --logo-h: 1.17rem; }
   h1 { font-size: 1.4rem; }
   h2 { font-size: 1.15rem; }
   table { font-size: 0.85rem; }
