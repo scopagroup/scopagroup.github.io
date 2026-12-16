@@ -12,12 +12,27 @@
 #   location -- "[Institution, ]City, [State, ]Country" or "virtual"
 #   year     -- year the talk was given
 
+- speaker: "A. Mang"
+  title: "Scalable inversion and learning with differential equations"
+  kind: "Invited talk"
+  venue: "Organization of Graduate Students in Mathematics (OGSM), Department of Mathematics, Tufts University"
+  location: "Medford, MA, US"
+  year: 2026
+
 - speaker: "A. Islam"
   title: "Tensorial reduced-order models for parametric coupled reaction–diffusion systems"
   kind: "Contributed talk"
   venue: "SIAM Texas-Louisiana Sectional Meeting"
   acronym: "SIAM TX-LA 26"
   location: "Southern Methodist University, Dallas, TX, US"
+  year: 2026
+
+- speaker: "A. Mang"
+  title: "Tensor-based surrogate models for parametric brain tumor growth dynamics"
+  kind: "Contributed talk"
+  venue: "World Congress on Computational Mechanics and ECCOMAS Congress"
+  acronym: "WCCM-ECCOMAS 2026"
+  location: "Munich, DE"
   year: 2026
 
 - speaker: "A. Islam"
@@ -27,6 +42,21 @@
   acronym: "AN26"
   session: "Scalable and Hardware-Aware Algorithms for Large-Scale Inverse Problems"
   location: "Cleveland, OH, US"
+  year: 2026
+
+- speaker: "A. Mang"
+  title: "Integrating data- and physics-driven methods for decision making under uncertainty"
+  kind: "Invited talk"
+  venue: "Workshop on Integrating Data- and Physics-Driven Methods for Decision Making under Uncertainty, Casa Matemática Oaxaca"
+  location: "Oaxaca, MX"
+  year: 2026
+
+- speaker: "A. Mang"
+  title: "A generalized alternating nonlinear GMRES acceleration method"
+  kind: "Contributed talk"
+  venue: "International Linear Algebra Society Conference"
+  acronym: "ILAS26"
+  location: "Virginia Tech, Blacksburg, VA, US"
   year: 2026
 
 - speaker: "A. Mang"
@@ -44,6 +74,35 @@
   venue: "Department of Computational Applied Mathematics & Operations Research, Rice University"
   location: "Houston, TX, US"
   year: 2026
+
+- speaker: "A. Mang"
+  title: "Principled algorithms for model- and data-driven discovery"
+  kind: "Invited seminar talk"
+  venue: "Hewlett Packard Enterprise Data Science Institute, University of Houston"
+  location: "virtual"
+  year: 2026
+
+- speaker: "A. Mang"
+  title: "Tensor-based surrogate models for digital twin applications in brain cancer dynamics"
+  kind: "Contributed talk"
+  venue: "Joint Mathematics Meetings"
+  acronym: "JMM26"
+  location: "Washington, DC, US"
+  year: 2026
+
+- speaker: "A. Mang"
+  title: "Scalable and principled algorithms for scientific computing and data-enabled discovery"
+  kind: "Invited talk"
+  venue: "Tufts University"
+  location: "Medford, MA, US"
+  year: 2025
+
+- speaker: "A. Mang"
+  title: "Fast algorithms for inverse transport problems"
+  kind: "Invited talk"
+  venue: "Texas Tech University"
+  location: "Lubbock, TX, US"
+  year: 2025
 
 - speaker: "A. Mang"
   title: "A generalized alternating nonlinear GMRES acceleration method"

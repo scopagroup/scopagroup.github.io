@@ -12,6 +12,10 @@ Below you can find a list of the current and past members of the SCOPA group. If
 
 <div class="people-grid">
 <div class="person-card">
+<div class="person-name"><a href="https://andreasmang.github.io">Andreas Mang</a></div>
+<div class="person-role">Associate Professor</div>
+</div>
+<div class="person-card">
 <div class="person-name"><a href="https://www.linkedin.com/in/pegah-amiri-a32272150">Pegah Amiri</a></div>
 <div class="person-role">Graduate Student</div>
 </div>
@@ -22,10 +26,6 @@ Below you can find a list of the current and past members of the SCOPA group. If
 <div class="person-card">
 <div class="person-name"><a href="https://ashikislam828.github.io">Asikul Islam</a></div>
 <div class="person-role">Graduate Student</div>
-</div>
-<div class="person-card">
-<div class="person-name"><a href="https://andreasmang.github.io">Andreas Mang</a></div>
-<div class="person-role">Associate Professor</div>
 </div>
 <div class="person-card">
 <div class="person-name"><a href="https://scholar.google.com/citations?user=x4Th7jYAAAAJ">Samundra Regmi</a></div>
@@ -53,6 +53,10 @@ The following students completed their PhD in the Department of Mathematics at t
   *Efficient numerical methods for initial value control problems for diffeomorphic image registration*<br>
   [Thesis](https://hdl.handle.net/10657/15999) | PhD, University of Houston, August 2023
 
+* **Dr. Saeed (Sorena) Sarmadi**<br>
+  *Stochastic neural networks for cell tracking in video recordings of bacterial colonies*<br>
+  PhD, University of Houston, December 2020 (co-advised with Dr. R. Azencott)
+
 ## Alumni
 
 The alumni below were members of the group at the University of Houston. SURF (Summer Undergraduate Research Fellowship) and PURS (Provost's Undergraduate Research Scholarship) are undergraduate research programs at the University of Houston.
@@ -66,7 +70,6 @@ The alumni below were members of the group at the University of Houston. SURF (S
 * Ali Hamza Abidi Syed (Undergraduate; PURS and SURF recipient; Spring and Summer 2021)
 * Yaseen Syed (Undergraduate; PURS recipient; Spring 2021)
 * Gundeep Singh (Undergraduate; PURS recipient; Summer 2019 and Fall 2021)
-* Dr. Saeed (Sorena) Sarmadi (PhD Student; co-advised with Dr. R. Azencott; 2017--2020)
 * Haley Rosso (Undergraduate; SURF recipient; Summer 2020)
 * Hossein Dabirian (Graduate Student; co-advised with Dr. R. Azencott; 2019--2021)
 * Dr. James L. Herring (Postdoctoral Researcher; 2018--2019)

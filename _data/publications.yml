@@ -9,6 +9,13 @@
 #   arxiv    – full arXiv URL (optional)
 #   category – journal | preprint | conference | book | bookchapter
 
+- title: "Optimal control of RKHS diffeomorphic flows for classification and generative modeling"
+  authors: "C. Chukwuemeka & A. Mang"
+  venue: ""
+  year: 2026
+  arxiv: "https://arxiv.org/abs/2611.23497"
+  category: "preprint"
+
 - title: "Tensor-based reduced-order modeling for optimization-based inverse problems"
   authors: "S. Islam, A. Mang & M. Olshanskii"
   venue: ""
@@ -39,6 +46,14 @@
   arxiv: "https://arxiv.org/abs/2510.14197"
   category: "journal"
 
+- title: "A generalized alternating NGMRES method for PDE-constrained optimization problems governed by transport equations"
+  authors: "Y. He & A. Mang"
+  venue: "Journal of Numerical Mathematics, 34(4):685–724, 2026"
+  year: 2026
+  doi: "https://doi.org/10.1515/jnma-2025-0174"
+  arxiv: "https://arxiv.org/abs/2510.08782"
+  category: "journal"
+
 - title: "Fast k-means clustering in Riemannian manifolds via Fréchet maps: Applications to large-dimensional SPD matrices"
   authors: "J. Shi, N. Charon, A. Mang, D. Labate & R. Azencott"
   venue: ""
@@ -48,16 +63,9 @@
 
 - title: "VPreg: An optimal control formulation for diffeomorphic image registration based on the variational principle grid generation method"
   authors: "Z. Zhou, B. Zhao, A. Mang & G. Liao"
-  venue: ""
+  venue: "SIAM Journal on Imaging Sciences (in press)"
   year: 2025
   arxiv: "https://arxiv.org/abs/2510.13109"
-  category: "preprint"
-
-- title: "A generalized alternating NGMRES method for PDE-constrained optimization problems governed by transport equations"
-  authors: "Y. He & A. Mang"
-  venue: ""
-  year: 2025
-  arxiv: "https://arxiv.org/abs/2510.08782"
   category: "preprint"
 
 - title: "Rare events analysis and computation for stochastic evolution of bacterial populations"
@@ -218,7 +226,7 @@
 
 - title: "An inverse problem formulation for parameter estimation of a reaction-diffusion model of low grade gliomas"
   authors: "A. Gholami, A. Mang & G. Biros"
-  venue: "Journal of Mathematical Biology, 72(1):409–433, 2016"
+  venue: "Journal of Mathematical Biology, 72(1–2):409–433, 2016"
   year: 2016
   doi: "https://doi.org/10.1007/s00285-015-0888-x"
   arxiv: "https://arxiv.org/abs/1408.6221"
@@ -264,7 +272,7 @@
 
 - title: "Biophysical modeling of brain tumor progression: From unconditionally stable explicit time integration to an inverse problem with parabolic PDE constraints for model calibration"
   authors: "A. Mang, A. Toma, T. A. Schuetz, S. Becker, C. Mohr, T. Eckey, D. Petersen & T. M. Buzug"
-  venue: "Medical Physics, 39(7):4444–4460, 2012"
+  venue: "Medical Physics, 39(7):4444–4459, 2012"
   year: 2012
   doi: "https://doi.org/10.1118/1.4722749"
   category: "journal"
