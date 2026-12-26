@@ -5,6 +5,12 @@
 #   date -- shown as written, e.g. "Nov 2026" or "Fall 2026"
 #   text -- one sentence; Markdown links are allowed
 
+- date: "Dec 2026"
+  text: "New preprint by S. Regmi on [numerical integration of geodesic shooting equations for invariant Sobolev metrics on curve and surface spaces](https://arxiv.org/abs/2612.39879), with E. Hartman and N. Charon."
+
+- date: "Nov 2026"
+  text: "New preprint by C. Chukwuemeka on [optimal control of RKHS diffeomorphic flows for classification and generative modeling](https://arxiv.org/abs/2611.23497)."
+
 - date: "Nov 2026"
   text: "C. Chukwuemeka and S. Bari presented posters at the SIAM Conference on Mathematics of Data Science (MDS26) in Salt Lake City, UT, co-chaired by A. Mang."
 
