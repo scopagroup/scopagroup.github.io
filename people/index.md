@@ -12,10 +12,6 @@ Below you can find a list of the current and past members of the SCOPA group. Th
 
 <div class="people-grid">
 <div class="person-card">
-<div class="person-name"><a href="https://andreasmang.github.io">Andreas Mang</a></div>
-<div class="person-role">Associate Professor</div>
-</div>
-<div class="person-card">
 <div class="person-name"><a href="https://www.linkedin.com/in/pegah-amiri-a32272150">Pegah Amiri</a></div>
 <div class="person-role">Graduate Student</div>
 </div>
@@ -26,6 +22,10 @@ Below you can find a list of the current and past members of the SCOPA group. Th
 <div class="person-card">
 <div class="person-name"><a href="https://ashikislam828.github.io">Asikul Islam</a></div>
 <div class="person-role">Graduate Student</div>
+</div>
+<div class="person-card">
+<div class="person-name"><a href="https://andreasmang.github.io">Andreas Mang</a></div>
+<div class="person-role">Associate Professor</div>
 </div>
 <div class="person-card">
 <div class="person-name"><a href="https://scholar.google.com/citations?user=x4Th7jYAAAAJ">Samundra Regmi</a></div>
@@ -55,7 +55,7 @@ The following students completed their PhD in the Department of Mathematics at t
 
 * **Dr. Saeed (Sorena) Sarmadi**<br>
   *Stochastic neural networks for cell tracking in video recordings of bacterial colonies*<br>
-  PhD, University of Houston, December 2020 (co-advised with Dr. R. Azencott)
+  [Thesis](https://hdl.handle.net/10657/7991) | PhD, University of Houston, December 2020 (co-advised with Dr. R. Azencott)
 
 ## Alumni
 
