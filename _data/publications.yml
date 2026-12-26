@@ -66,7 +66,7 @@
   venue: "SIAM Journal on Imaging Sciences (in press)"
   year: 2025
   arxiv: "https://arxiv.org/abs/2510.13109"
-  category: "preprint"
+  category: "journal"
 
 - title: "Rare events analysis and computation for stochastic evolution of bacterial populations"
   authors: "Y. Su, B. Geiger, I. Timofeyev, A. Mang & R. Azencott"
@@ -271,7 +271,7 @@
   category: "conference"
 
 - title: "Biophysical modeling of brain tumor progression: From unconditionally stable explicit time integration to an inverse problem with parabolic PDE constraints for model calibration"
-  authors: "A. Mang, A. Toma, T. A. Schuetz, S. Becker, C. Mohr, T. Eckey, D. Petersen & T. M. Buzug"
+  authors: "A. Mang, A. Toma, T. A. Schuetz, S. Becker, T. Eckey, C. Mohr, D. Petersen & T. M. Buzug"
   venue: "Medical Physics, 39(7):4444–4459, 2012"
   year: 2012
   doi: "https://doi.org/10.1118/1.4722749"

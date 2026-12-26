@@ -475,6 +475,20 @@ details > p:first-of-type {
   text-align: center;
 }
 
+/* The seed-spiral mark above the title. The hero is dark in both themes, so
+   it always uses the on-dark artwork. It is decorative (the h1 names the
+   group), and the global img frame, shadow and dark-mode dimming are removed
+   because they would draw a box around the transparent SVG. */
+.hero .hero-mark {
+  display: block;
+  width: 7rem;
+  height: auto;
+  margin: 0 auto 1.25rem;
+  border-radius: 0;
+  box-shadow: none;
+  opacity: 1;
+}
+
 .hero h1 {
   color: #fff;
   font-size: 2.2rem;
@@ -839,6 +853,7 @@ details > p:first-of-type {
   h2 { font-size: 1.3rem; }
   .hero { padding: 2rem 1.25rem; }
   .hero h1 { font-size: 1.6rem; }
+  .hero .hero-mark { width: 5rem; margin-bottom: 1rem; }
   .people-grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 1rem; }
   .news-list .news-item { grid-template-columns: 1fr; }
   .content-container {

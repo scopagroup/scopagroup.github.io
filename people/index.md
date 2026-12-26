@@ -6,7 +6,7 @@ permalink: /people/
 
 # The SCOPA Group
 
-Below you can find a list of the current and past members of the SCOPA group. If you are interested in joining the group, please see the [Join us]({{ '/join/' | relative_url }}) page.
+Below you can find a list of the current and past members of the SCOPA group. The group was based at the University of Houston until it moved to Tufts University in 2026, so the former students and alumni listed below were members in Houston. If you are interested in joining the group, please see the [Join us]({{ '/join/' | relative_url }}) page.
 
 ## Current Members
 

@@ -10,7 +10,7 @@ We have research projects for graduate and undergraduate students who are intere
 
 ## Prospective PhD Students
 
-Graduate students join the group through the [PhD program in Mathematics](https://math.tufts.edu/academics/graduate-programs/phd-mathematics) at Tufts University. Information on how to apply can be found on the department's [admissions page](https://math.tufts.edu/prospective-students/how-apply-graduate-program). For questions about admissions, please contact the director of graduate studies listed there.
+Graduate students join the group through the [PhD program in Mathematics](https://math.tufts.edu/academics/graduate-programs/phd-mathematics) at Tufts University. Information on how to apply can be found on the department's [admissions page](https://math.tufts.edu/prospective-students/how-apply-graduate-program). For questions about the PhD program, please contact the graduate program director listed on the department's [graduate programs page](https://math.tufts.edu/academics/graduate-programs).
 
 Please contact [Andreas Mang]({{ '/contact/' | relative_url }}) directly only if you are already enrolled in the program, or if you have specific questions about the group's research.
 

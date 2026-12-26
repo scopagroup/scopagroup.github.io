@@ -5,6 +5,7 @@ permalink: /
 ---
 
 <div class="hero">
+<img class="hero-mark" src="{{ '/assets/logo/scopa-mark-on-dark.svg' | relative_url }}" alt="" width="112" height="112">
 <h1>SCOPA Group</h1>
 <p>Where <span class="hero-accent">simulation</span> meets <span class="hero-accent">learning</span> &mdash; algorithms with the rigor of numerical analysis and the reach of modern hardware to enable data-driven discovery.</p>
 </div>

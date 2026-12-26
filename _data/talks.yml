@@ -76,6 +76,14 @@
   year: 2026
 
 - speaker: "A. Mang"
+  title: "Machine learning for UQ in inverse problems governed by nonlinear dynamical systems"
+  kind: "Contributed talk"
+  venue: "SIAM Conference on Uncertainty Quantification"
+  acronym: "UQ26"
+  location: "Minneapolis, MN, US"
+  year: 2026
+
+- speaker: "A. Mang"
   title: "Principled algorithms for model- and data-driven discovery"
   kind: "Invited seminar talk"
   venue: "Hewlett Packard Enterprise Data Science Institute, University of Houston"
@@ -95,6 +103,13 @@
   kind: "Invited talk"
   venue: "Tufts University"
   location: "Medford, MA, US"
+  year: 2025
+
+- speaker: "A. Mang"
+  title: "Fast algorithms for inverse transport problems"
+  kind: "Invited talk"
+  venue: "Department of Mathematics, University of Houston"
+  location: "Houston, TX, US"
   year: 2025
 
 - speaker: "A. Mang"
@@ -174,6 +189,13 @@
   session: "Inverse Problems and Data Assimilation for Digital Twins"
   location: "Paris, FR"
   year: 2025
+
+- speaker: "A. Mang"
+  title: "Fast algorithms for model- and data-informed decision-making"
+  kind: "Contributed talk"
+  venue: "Mat•AI: Team Building through Scientific Communication, University of Houston"
+  location: "Houston, TX, US"
+  year: 2024
 
 - speaker: "A. Mang"
   title: "Fast iterative methods for large-scale initial value control problems"
@@ -425,6 +447,14 @@
   acronym: "JMM22"
   location: "virtual"
   year: 2022
+
+- speaker: "A. Mang"
+  title: "CLAIRE: A scalable multi-GPU solver for diffeomorphic image registration in 3D"
+  kind: "Contributed talk"
+  venue: "SIAM Texas-Louisiana Sectional Meeting"
+  acronym: "SIAM TX-LA 21"
+  location: "South Padre Island, TX, US"
+  year: 2021
 
 - speaker: "N. Himthani"
   title: "CLAIRE: A scalable multi-GPU solver for diffeomorphic image registration in 3D"
@@ -718,6 +748,27 @@
   venue: "Numerical Analysis and Scientific Computing Seminar, Department of Mathematics & Computer Science, Emory University"
   location: "Atlanta, GA, US"
   year: 2018
+
+- speaker: "A. Mang"
+  title: "CLAIRE: A parallel solver for constrained diffeomorphic image registration"
+  kind: "Contributed talk"
+  venue: "UH Maths Workshop on Diffeomorphic Shape Matching and Nonlinear Image Registration, University of Houston"
+  location: "Houston, TX, US"
+  year: 2018
+
+- speaker: "A. Mang"
+  title: "Constrained diffeomorphic image registration: Formulations and numerics"
+  kind: "Contributed talk"
+  venue: "UH Maths Workshop on Diffeomorphic Shape Matching and Nonlinear Image Registration, University of Houston"
+  location: "Houston, TX, US"
+  year: 2018
+
+- speaker: "A. Mang"
+  title: "Inverse problems meet imaging sciences: From applications to parallel computing"
+  kind: "Invited colloquium talk"
+  venue: "Undergraduate Colloquium, Department of Mathematics, University of Houston"
+  location: "Houston, TX, US"
+  year: 2017
 
 - speaker: "A. Mang"
   title: "Preconditioners for the reduced space Hessian in hyperbolic optimal control problems"
