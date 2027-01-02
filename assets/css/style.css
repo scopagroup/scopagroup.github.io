@@ -641,27 +641,7 @@ details > p:first-of-type {
   color: #fff;
 }
 
-/* The count is set apart by size only. Dimming it with opacity took it below
-   WCAG AA (2.6:1 on an unselected button in light mode), so it keeps the
-   button's own text colour. */
-.pub-filter-n {
-  display: inline-block;
-  margin-left: 0.15em;
-  font-size: 0.92em;
-  font-variant-numeric: tabular-nums;
-}
-
 .output-section[hidden] { display: none; }
-.pub-year-group[hidden] { display: none; }
-
-.pub-year {
-  font-size: 1rem;
-  color: var(--color-muted);
-  margin: 1.5rem 0 0.25rem;
-  padding-bottom: 0.25rem;
-  border-bottom: 1px solid var(--color-border);
-  font-variant-numeric: tabular-nums;
-}
 
 /* group members in author lists */
 .pub-meta strong { color: var(--color-heading); }
