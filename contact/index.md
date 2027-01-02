@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Contact"
+description: "How to reach Andreas Mang and the SCOPA group: office in the Joyce Cummings Center, mailing address, and email, Department of Mathematics, Tufts University."
 permalink: /contact/
 ---
 

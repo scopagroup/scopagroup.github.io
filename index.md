@@ -1,6 +1,7 @@
 ---
 layout: default
-title: "Home"
+title: "SCOPA"
+description: "SCOPA, a scientific computing group at Tufts University, designs scalable algorithms at the interface of machine learning, optimization, and scientific computing."
 permalink: /
 ---
 

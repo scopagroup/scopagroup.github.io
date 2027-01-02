@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "People"
+description: "Current members, former PhD students, and alumni of the SCOPA group at Tufts University, which was based at the University of Houston until 2026."
 permalink: /people/
 ---
 

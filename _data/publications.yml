@@ -9,6 +9,13 @@
 #   arxiv    – full arXiv URL (optional)
 #   category – journal | preprint | conference | book | bookchapter
 
+- title: "Numerical integration of geodesic shooting equations for invariant Sobolev metrics on curve and surface spaces"
+  authors: "S. Regmi, E. Hartman, A. Mang & N. Charon"
+  venue: ""
+  year: 2026
+  arxiv: "https://arxiv.org/abs/2612.39879"
+  category: "preprint"
+
 - title: "Optimal control of RKHS diffeomorphic flows for classification and generative modeling"
   authors: "C. Chukwuemeka & A. Mang"
   venue: ""
@@ -101,7 +108,7 @@
   category: "journal"
 
 - title: "CLAIRE—Parallelized diffeomorphic image registration for large-scale biomedical imaging applications"
-  authors: "M. Brunn, N. Himthani, J. Y. Kim, M. Schulte, A. Mang & G. Biros"
+  authors: "N. Himthani, M. Brunn, J. Y. Kim, M. Schulte, A. Mang & G. Biros"
   venue: "Journal of Imaging, 8(9):251, 2022"
   year: 2022
   doi: "https://doi.org/10.3390/jimaging8090251"
@@ -155,7 +162,7 @@
   category: "conference"
 
 - title: "Integrated biophysical modeling and image analysis: Application to neuro-oncology"
-  authors: "A. Mang, S. Bakas, S. Subramanian, G. Biros & C. Davatzikos"
+  authors: "A. Mang, S. Bakas, S. Subramanian, C. Davatzikos & G. Biros"
   venue: "Annual Review of Biomedical Engineering, 22:309–341, 2020"
   year: 2020
   doi: "https://doi.org/10.1146/annurev-bioeng-062117-121105"

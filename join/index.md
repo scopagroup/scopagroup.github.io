@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Join us"
+description: "How Tufts PhD students and undergraduates can join the SCOPA group for research in scientific computing, optimization, inverse problems, and machine learning."
 permalink: /join/
 ---
 
@@ -16,7 +17,7 @@ Please contact [Andreas Mang]({{ '/contact/' | relative_url }}) directly only if
 
 ## Tufts Undergraduates
 
-We offer research projects for undergraduate students currently enrolled at Tufts University. Tufts supports summer research with faculty through the [Summer Scholars](https://students.tufts.edu/academic-advice-and-support/scholar-development/what-we-assist/research-opportunities-and-funding/summer-scholars-program), [Laidlaw Scholars](https://provost.tufts.edu/teaching-research/laidlaw-scholars-program/), and [VERSE](https://students.tufts.edu/gsas-deans-office/diversity-inclusion-community/verse-scholars-program) programs, and research projects can lead to a [senior honors thesis](https://math.tufts.edu/resources/honors-research). The department's [research opportunities page](https://math.tufts.edu/resources/research-opportunities) has more information.
+We offer research projects for undergraduate students currently enrolled at Tufts University. Tufts supports summer research with faculty through the [Summer Scholars](https://students.tufts.edu/academic-advising-and-undergraduate-studies/scholarship-and-research/summer-scholars-program), [Laidlaw Scholars](https://provost.tufts.edu/laidlaw-scholars-program/), and [VERSE](https://students.tufts.edu/gsas-deans-office/diversity-inclusion-community/verse-scholars-program) programs, and research projects can lead to a [senior honors thesis](https://math.tufts.edu/resources/honors-research). The department's [research opportunities page](https://math.tufts.edu/resources/research-opportunities) has more information.
 
 When you get in touch, please include your year and major, the courses you have taken in mathematics and computing, any programming experience, and the research direction that interests you.
 

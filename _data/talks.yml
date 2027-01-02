@@ -453,14 +453,6 @@
   kind: "Contributed talk"
   venue: "SIAM Texas-Louisiana Sectional Meeting"
   acronym: "SIAM TX-LA 21"
-  location: "South Padre Island, TX, US"
-  year: 2021
-
-- speaker: "N. Himthani"
-  title: "CLAIRE: A scalable multi-GPU solver for diffeomorphic image registration in 3D"
-  kind: "Contributed talk"
-  venue: "SIAM Texas-Louisiana Sectional Meeting"
-  acronym: "SIAM TX-LA 21"
   session: "Mathematics and Computation in Biomedicine"
   location: "South Padre Island, TX, US"
   year: 2021

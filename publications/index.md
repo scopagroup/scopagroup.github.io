@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Publications"
+description: "Journal articles, preprints, conference papers, book chapters, talks, and posters by members of the SCOPA group, newest first and filterable by type."
 permalink: /publications/
 ---
 

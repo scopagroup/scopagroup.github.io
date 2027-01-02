@@ -1,5 +1,8 @@
 title: "SCOPA"
 description: "SCOPA (Simulation, Calibration, Optimization, Prediction & Analysis) is a scientific computing group in the Department of Mathematics at Tufts University."
+# jekyll-seo-tag titles the home page "SCOPA | <tagline>" because its page
+# title (index.md) equals this site title; every other page is "<title> | SCOPA".
+tagline: "Scientific Computing Group at Tufts University"
 lang: en
 
 plugins:

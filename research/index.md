@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Research"
+description: "Research themes of the SCOPA group: integrating models with data, learning and numerics, reduction and scale, and geometry and applications."
 permalink: /research/
 ---
 

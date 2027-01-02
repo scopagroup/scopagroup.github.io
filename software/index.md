@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Software"
+description: "Open-source software from the SCOPA group: CLAIRE for diffeomorphic image registration on GPUs, BacTrak for cell tracking, and greedygeo for rare events."
 permalink: /software/
 ---
 
